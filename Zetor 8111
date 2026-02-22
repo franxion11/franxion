@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Moja Strona</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+<h1>Witaj na mojej stronie 👋</h1>
+<p>To moja pierwsza strona na GitHub Pages!</p>
+
+<img src="zdjecie.jpg" width="300">
+
+</body>
